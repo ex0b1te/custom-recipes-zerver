@@ -66,3 +66,45 @@ Reinforced Mace Upgrade (Craft only!) Warden drops Sonic Boom enchantment abilit
 Reinforce Netherite Sword Upgrade (Craft only!) Wither drops Wither Skull enchantment ability only for this Sword!
 
 <img width="1026" height="442" alt="smithing_custom_upgrade_sword" src="https://github.com/user-attachments/assets/239e0bdd-4961-408f-afe4-1a4023c5b2ec" />
+
+Reinforced Netherite Hoe Upgrade (Craft only!) Evoker drops Fang Enchantment ability only for this Hoe!
+
+<img width="925" height="448" alt="smithing_custom_upgrade_hoe" src="https://github.com/user-attachments/assets/88bc78a0-1514-449a-8a32-afca8361de32" />
+
+
+Armor Trim Bonus from https://modrinth.com/datapack/astras-trim-bonuses:
+
+Zerver-Customication-Balancing:
+
+MATERIAL BONUSES
+- AMETHYST: glowing effect.
+- COPPER: +4 mining efficiency.
+- DIAMOND: +0.0125 movement speed.
+- EMERALD: +0.5 attack knockback.
+- GOLD: +0.25 attack speed.
+- IRON: +2 armor points.
+- LAPIS: +1 respiration.
+- NETHERITE: -0.15 taken knockback.
+- QUARTZ: -0.1 fall damage taken.
+- REDSTONE: +1 attack damage.
+- RESIN: -0.125 burning time.
+
+PATTERN SET BONUSES
+- BOLT: +0.05 movement speed, +0.5 attack speed, -0.5 attack damage
+- COAST: +7 respiration, -0.1 block break speed, -0.005 movement speed
+- DUNE: +6 attack damage, -0.15 attack speed, -0.005 movement speed
+- EYE: -0.35 fall damage multiplier, -0.15 attack speed, -2 armor toughness
+- FLOW: +0.84 jump strength, +4 safe fall distance, +0.03 gravity
+- HOST: +16 mining efficiency, -0.5 entity interaction range, -0.5 block interaction range
+- RAISER: +2 entity interaction range, +2 block interaction range, +0.25 scale
+- RIB: -0.5 burning time, +1 movement efficiency, -2 maximum health
+- SENTRY: +1 attack speed, -1 attack damage, -2 armor points
+- SHAPER: -0.25 scale, +0.1 movement speed, -0.5 entity interaction range
+- SILENCE: +3 armor points, +1 XP per second, -0.015 movement speed
+- SNOUT: +3 attack damage, +0.5 attack knockback, -0.15 attack speed
+- SPIRE: +5 safe fall distance, -0.25 fall damage multiplier, -0.02 gravity
+- TIDE: +2 submerged mining speed, +4 respiration, +0.5 burning time
+- VEX: +1 attack knockback, +0.75 attack speed, -0.03 gravity
+- WARD: +1 knockback resistance, +4 entity interaction range, +0.5 scale
+- WAYFINDER: +4 block interaction range, -0.15 block break speed, -0.5 entity interaction range
+- WILD: +3 attack knockback, +0.15 burning time, +0.15 fall damage multiplier

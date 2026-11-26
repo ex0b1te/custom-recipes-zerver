@@ -19,7 +19,7 @@ Spectral (Bow)
 
 Craft only: Soulbound, Longivity, Eternal, Health(5)
 
-Alle enchantments without th "Craft only!" tag) can be found in enchanting table, on random loot, on traded equipment, villager trades or in treasure chests. The Health enchantment is excluded from trading/traded equipment but its craftable and can be found in random loot and treasure loot!
+Alle enchantments without the "Craft only!" tag can be found in enchanting table, on random loot, on traded equipment, villager trades or in treasure chests. The Health enchantment is excluded from trading/traded equipment but its craftable and can be found in random loot and treasure loot!
 
 The most is self explaining
 

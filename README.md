@@ -139,19 +139,29 @@ Basis: [Astra's Trim Bonuses auf Modrinth](https://modrinth.com/datapack/astras-
 
 ## Gameplay, QoL & Server-Mechaniken
 
-### Bereits beschriebene Features
-* **Revault:** Trail-Vaults setzen sich nach Ablauf des Timers zurück (**Normal Vaults: 1 Stunde**, **Ominous Vaults: 3 Stunden**). Der Timer zählt nur, wenn ein Spieler online ist.
+* **Revault:** Trial-Vaults setzen sich nach Ablauf des Timers zurück (**Normal Vaults: 1 Stunde**, **Ominous Vaults: 3 Stunden**). Der Timer zählt nur, wenn ein Spieler online ist.
 * **BedXP:** 7 XP-Punkte fürs Schlafen im Bett.
+* **HungerBed:** Schlafen beeinflusst den Hungerwert.
+* **BetterMultiplayerSleep:** Ein schlafender Spieler reicht, um die Nacht zu überspringen.
 * **FullGhastAhead:** Happy Ghasts sind 2× schneller.
 * **Herd Immunity:** Einmal einen Zombie-Villager heilen, und der gesamte Server erhält den Rabatt.
-* **qshulkerboxes:** Mit *Sneak + Rechtsklick* Shulkerboxen direkt im Inventar öffnen.
-
-### Zusätzliche Datapacks aus dem Server-Ordner
-* **BetterMultiplayerSleep:** Angepasstes Schlafen im Multiplayer.
-* **HungerBed:** Schlafen beeinflusst den Hungerwert.
+* **qshulkerboxes:** *Sneak + Rechtsklick*, um Shulkerboxen direkt im Inventar zu öffnen.
+* **afk-display:** Zeigt den AFK-Status an.
+* **anvilcrusher_rework:** 64 Kohleblöcke können zu 1 Diamond Ore gecrushed werden.
+* **bcauldron:** Erweiterte Kessel-Mechaniken ([Ketket's Better Cauldrons](https://modrinth.com/datapack/ketkets-better-cauldrons)):
+  * Farben entfernen (z. B. bei Glas, Rüstung oder Wolle)
+  * `Dirt → Mud` und `Concrete Powder → Concrete`
+* **dash_trident_killers:** Bedrock-Trident-Killer in Java.
+* **fast-leaf-decay:** Laubblöcke zerfallen schneller (wirkt ohne *Timber*).
+* **mineable-spawner:** Ermöglicht das Abbauen und Mitnehmen von Spawnern.
+* **no-enderman-grief:** Verhindert, dass Endermen Blöcke klauen oder versetzen.
 * **Throwable Fire Charges:** Feuerkugeln lassen sich werfen.
-* **afk-display:** Zeigt AFK-Status an.
-* **anvilcrusher_rework:** Überarbeitetes Zerbrechen/Nutzen von Ambossen.
-* **bcauldron:** Erweiterte Kessel-Mechaniken (*Cauldron*).
-* **dash_trident_killers:** Dash-Mechanik für Dreizacke (*Trident*).
-* **fast
+* **throw-axe-datapack:** Äxte lassen sich werfen (nur mit *Throwing*-Verzauberung).
+* **throwing_disc:** Craftbare, werfbare Discs mit Vanilla-Music-Disc-Texturen und 3 neuen Verzauberungen (*Grapple*, *Colossus I–III*, *Tornado*) ([Throwing Disc Datapack](https://modrinth.com/datapack/throwing-disc-datapack)).
+* **trident-all-weather-channeling:** *Channeling* auf Dreizacken funktioniert auch ohne Gewitter.
+* **vanilla-refresh:** Kleine Vanilla-Verbesserungen und QoL-Anpassungen ([Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh)).
+* **vanilla_recipes_reforged:** Angepasste und ergänzte Crafting-Rezepte ([Vanilla Recipes Reforged](https://modrinth.com/datapack/vanilla-recipes-reforged)).
+* **XP Bottling:**
+  * **Zaubertisch (`xpbottling_standalone_enchanttable`):** 64 XP-Flaschen pro Nutzung abfüllbar.
+  * **Notenblock (`xpbottling_standalone_noteblock`):** 1 XP-Flasche pro Nutzung abfüllbar.
+* **zombie_leader_visible_pack:** Macht Zombie-Anführer (*Zombie Leaders*) optisch erkennbar; Drop-Chance von **1 % auf Ominous Trial Keys**.

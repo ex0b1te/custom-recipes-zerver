@@ -66,7 +66,7 @@
 
 ## 🛡️ Upgrades & Spezial-Items
 
-- 🪶 **Elytra-Upgrade (*Craft only!*):** Brustplatte geht beim Upgrade verloren.
+- 🦋 **Elytra-Upgrade (*Craft only!*):** Brustplatte geht beim Upgrade verloren.
 - 🔮 **Infinite Pearl (*Craft only!*):** Unendliche Enderperle.
 - ⛏️ **Goldi Upgrade Pickaxe (*Craft only!*):** Keine Behutsamkeit (*Silk Touch*) oder Glück (*Fortune*) möglich.
 - 🔨 **Reinforced Mace Upgrade (*Craft only!*):** Warden droppt Sonic-Boom-Verzauberungsfähigkeit für diesen Streitkolben.
@@ -100,7 +100,7 @@
 - ✂️ **Trim Removal:** Diamant mit einem Rüstungsteil mit Trim kombinieren, um den Trim zu entfernen.
 - 🌀 **Curse Removal:** Echosplitter (*Echo Shard*) mit einem verfluchten Item (*Curse of Vanishing* oder *Curse of Binding*) kombinieren, um Flüche zu entfernen.
 - 📖 **Enchantment Transferring:** Verzaubertes Item mit einem normalen Buch kombinieren, um Verzauberungen auf das Buch zu übertragen.
-- 🪶 **Book Unsigning (ab 1.21.5+):** Signiertes Buch mit Feder und Tintenbeutel (*Ink Sac*) kombinieren, um die Signatur zu entfernen.
+- 📔 **Book Unsigning (ab 1.21.5+):** Signiertes Buch mit Feder und Tintenbeutel (*Ink Sac*) kombinieren, um die Signatur zu entfernen.
 
 ---
 
@@ -163,4 +163,19 @@ Basis: [Astra's Trim Bonuses auf Modrinth](https://modrinth.com/datapack/astras-
 - 💤 **afk-display:** Zeigt den AFK-Status an.
 - 💎 **anvilcrusher_rework:** 64 Kohleblöcke können zu 1 Diamond Ore gecrushed werden.
 - 🪣 **bcauldron:** Erweiterte Kessel-Mechaniken ([Ketket's Better Cauldrons](https://modrinth.com/datapack/ketkets-better-cauldrons)):
-  - Farben entfernen (z. B. bei Glas, Rüstung oder Wolle
+  - Farben entfernen (z. B. bei Glas, Rüstung oder Wolle)
+  - `Dirt → Mud` und `Concrete Powder → Concrete`
+- 🔱 **dash_trident_killers:** Bedrock-Trident-Killer in Java.
+- 🍃 **fast-leaf-decay:** Laubblöcke zerfallen schneller (wirkt ohne *Timber*).
+- 🏗️ **mineable-spawner:** Ermöglicht das Abbauen und Mitnehmen von Spawnern.
+- 🚫 **no-enderman-grief:** Verhindert, dass Endermen Blöcke klauen oder versetzen.
+- 🔥 **Throwable Fire Charges:** Feuerkugeln lassen sich werfen.
+- 🪓 **throw-axe-datapack:** Äxte lassen sich werfen (nur mit *Throwing*-Verzauberung).
+- 🥏 **throwing_disc:** Craftbare, werfbare Discs mit Vanilla-Music-Disc-Texturen und 3 neuen Verzauberungen (*Grapple*, *Colossus I–III*, *Tornado*) ([Throwing Disc Datapack](https://modrinth.com/datapack/throwing-disc-datapack)).
+- ⚡ **trident-all-weather-channeling:** *Channeling* auf Dreizacken funktioniert auch ohne Gewitter.
+- ✨ **vanilla-refresh:** Kleine Vanilla-Verbesserungen und QoL-Anpassungen ([Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh)).
+- 🛠️ **vanilla_recipes_reforged:** Angepasste und ergänzte Crafting-Rezepte ([Vanilla Recipes Reforged](https://modrinth.com/datapack/vanilla-recipes-reforged)).
+- 🧪 **XP Bottling:**
+  - **Zaubertisch (`xpbottling_standalone_enchanttable`):** 64 XP-Flaschen pro Nutzung abfüllbar.
+  - **Notenblock (`xpbottling_standalone_noteblock`):** 1 XP-Flasche pro Nutzung abfüllbar.
+- 🧟 **zombie_leader_visible_pack:** Macht Zombie-Anführer (*Zombie Leaders*) optisch erkennbar; Drop-Chance von **1 % auf Ominous Trial Keys**.

@@ -37,7 +37,7 @@
 | **Soulbound** | Ausrüstung / Items | – | *Craft only!* | Bindet das Item an deine Seele |
 | **Longevity** | Ausrüstung / Items | – | *Craft only!* | Erhöhte Haltbarkeit |
 | **Health** | Rüstung | Stufe 5 | *No Trading* (Craft + Loot) | Mehr maximale Lebenspunkte |
-| **Eternal** | Gedroppte Items | – | *Craft only!* | Despawnt nicht; immun gegen Lava, Feuer, Explosionen & Kakteen (nur Void zerstört es), leuchtet gedroppt |
+| **Eternal** | Ausrüstung /Items | – | *Craft only!* | Despawnt nicht; immun gegen Lava, Feuer, Explosionen & Kakteen (nur Void zerstört es), leuchtet gedroppt |
 
 ### Bildnachweise zu Verzauberungen
 

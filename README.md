@@ -153,7 +153,7 @@ Basis: [Astra's Trim Bonuses auf Modrinth](https://modrinth.com/datapack/astras-
 
 ## 🎮 Gameplay, QoL & Server-Mechaniken
 
-- 💎 **DiamondNuggets** Plugin to smelt Diamond tools into Diamond Nuggets. 9 Diamond-Nuggets = 1 Diamond
+- 💎 **DiamondNuggets** Plugin to smelt Diamond tools into Diamond Nuggets. 9 Diamond-Nuggets = 1 Diamond (https://modrinth.com/plugin/diamondnuggets?g=26.3&l=paper)
 - 🗝️ **Revault:** Trial-Vaults setzen sich nach Ablauf des Timers zurück (**Normal Vaults: 1 Stunde**, **Ominous Vaults: 3 Stunden**). Der Timer zählt nur, wenn ein Spieler online ist.
 - 🛏️ **BedXP:** 160 XP-Punkte fürs Schlafen im Bett.
 - 🍖 **HungerBed:** Schlafen beeinflusst den Hungerwert.

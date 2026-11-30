@@ -1,119 +1,157 @@
-# Custom-Recipes/Enchantments/Balancing-Zerver
-Customized datapacks on our vanilla server:
+# Custom-Recipes / Enchantments / Balancing-Server
 
-These enchantments got added:
+Übersicht aller angepassten Datapacks, Verzauberungen, Upgrades und Balancing-Änderungen auf unserem Vanilla-Server.
 
-Magnetic, Reach (Every Tool/Weapon)
+---
 
-Veinminer (Pickaxe)
+## Inhaltsverzeichnis
+1. [Verzauberungen (Enchantments)](#verzauberungen-enchantments)
+2. [Upgrades & Spezial-Items](#upgrades--spezial-items)
+3. [Gear Tinkering (Schmiedetisch-Aktionen)](#gear-tinkering-schmiedetisch-aktionen)
+4. [Armor Trim Boni (Astra's Trim Bonuses – Rebalanced)](#armor-trim-boni-astras-trim-bonuses--rebalanced)
+5. [Gameplay, QoL & Server-Mechaniken](#gameplay-qol--server-mechaniken)
 
-Timber (Axe)
+---
 
-Life Steal (All Weapons) Level 3
+## Verzauberungen (Enchantments)
 
-Poisoning (2), Freezing (2) (Sword, only one possible: Fire Aspect, Poisoning or Freezing!)
+### Fundorte & Regeln
+* **Standard-Verzauberungen (ohne *Craft only!*):** Erhältlich über Zaubertisch, Random Loot, Villager-Trades / gehandelte Ausrüstung und Schatztruhen.
+* **Health (bis Stufe 5):** Ausgeschlossen von Villager-Trades / gehandelter Ausrüstung; craftbar sowie in Random Loot und Schatztruhen zu finden.
+* **Craft only:** Nur über das jeweilige Rezept/Setup herstellbar.
 
-Attack Speed (Sword, Mace)
+### Übersicht aller Verzauberungen
 
-Spectral (Bow)
+| Verzauberung | Ziel-Items | Max. / Info | Herkunft | Besonderheiten |
+| :--- | :--- | :--- | :--- | :--- |
+| **Magnetic** | Alle Werkzeuge & Waffen | – | Standard | Zieht abgebaute Items beim Schleichen direkt zu dir |
+| **Reach** | Alle Werkzeuge & Waffen | – | Standard | Erhöhte Reichweite |
+| **Veinminer** | Spitzhacke | – | Standard | Baut zusammenhängende Erzadern ab |
+| **Timber** | Axt | – | Standard | Fällt ganze Bäume |
+| **Life Steal** | Alle Waffen | Stufe 3 | Standard | Lebensraub bei Treffern |
+| **Poisoning** | Schwert | Stufe 2 | Standard | Exklusiv: nur **eine** aus *Fire Aspect*, *Poisoning* oder *Freezing* möglich |
+| **Freezing** | Schwert | Stufe 2 | Standard | Exklusiv: nur **eine** aus *Fire Aspect*, *Poisoning* oder *Freezing* möglich |
+| **Attack Speed** | Schwert, Streitkolben (Mace) | – | Standard | Erhöhte Angriffsgeschwindigkeit |
+| **Spectral** | Bogen | – | Standard | Spektral-Effekt |
+| **Withering** | Schwert | Bis Wither 2 | *Craft only!* | Rebalanced: Wirkt **nicht** gegen andere Spieler |
+| **Soulbound** | Ausrüstung / Items | – | *Craft only!* | Bindet das Item an deine Seele |
+| **Longevity** | Ausrüstung / Items | – | *Craft only!* | Erhöhte Haltbarkeit |
+| **Health** | Rüstung | Stufe 5 | *No Trading* (Craft + Loot) | Mehr maximale Lebenspunkte |
+| **Eternal** | Gedroppte Items | – | *Craft only!* | Despawnt nicht; immun gegen Lava, Feuer, Explosionen & Kakteen (nur Void zerstört es), leuchtet gedroppt |
 
-Craft only: Soulbound, Longivity, Eternal, Health(5)
+### Bildnachweise zu Verzauberungen
 
-Alle enchantments without the "Craft only!" tag can be found in enchanting table, on random loot, on traded equipment, villager trades or in treasure chests. The Health enchantment is excluded from trading/traded equipment but its craftable and can be found in random loot and treasure loot!
-
-The most is self explaining
-
-Revault:
-
-All Trail vaults reset after a certain time. Normal vaults: 1 hour, Ominous vaults: 3 hours. (Timer only counts down if a player is online!)
-
-BedXP:
-7xp points for sleeping
-
-
-
-(Craft only!) Get the wither effect on a sword! Up to Wither 2! REBALANCED: Doesn't affect other players!
+**Withering (Craft only! Up to Wither 2 – wirkt nicht auf andere Spieler):**
 <img width="873" height="269" alt="smithing_custom_enchantment_withering" src="https://github.com/user-attachments/assets/8623564f-09df-48bd-805c-7e0cb3d7db5e" />
 
-(Craft only!) Binds your item to your Soul!
+**Soulbound (Craft only! Bindet das Item an deine Seele):**
 <img width="1047" height="318" alt="smithing_custom_enchantment_soulbound" src="https://github.com/user-attachments/assets/7ce11a08-858e-4fd2-acc6-89ffe02d3578" />
 
-Porting mined items to you while sneaking! 
-
+**Magnetic (Porting mined items to you while sneaking):**
 <img width="1023" height="351" alt="smithing_custom_enchantment_magnetic" src="https://github.com/user-attachments/assets/abbddd4e-4a5e-473e-a182-765c1846ca46" />
 
-
-(Craft only!) More Durability!
+**Longevity (Craft only! More Durability):**
 <img width="931" height="267" alt="smithing_custom_enchantment_longevity" src="https://github.com/user-attachments/assets/930fec3b-136d-4fd9-8adc-e3a3810fdedc" />
 
-(No Trading) Enchantment for your Armor, more Healthpoints! Counts to Health 5! 
+**Health (No Trading – bis Health 5 für mehr Lebenspunkte):**
 <img width="744" height="267" alt="smithing_custom_enchantment_health" src="https://github.com/user-attachments/assets/bff0b45b-0d49-4e0f-8747-af423f900c37" />
 
-(Craft only!) Dropped Item can`t despawn and not be destroyed from Lava, Fire, Explosions, Cactus. Only from the Void! And the items is glowing when dropped! 
+**Eternal (Craft only! Kein Despawn, kein Schaden durch Lava/Feuer/Explosionen/Kakteen – nur Void, leuchtet gedroppt):**
 <img width="901" height="306" alt="smithing_custom_enchantment_eternal" src="https://github.com/user-attachments/assets/f4b95a03-cbaf-4643-9db8-dc2d79b8c019" />
 
-(Craft only!) Chestplate gets lost!
+---
+
+## Upgrades & Spezial-Items
+
+* **Elytra-Upgrade (*Craft only!*):** Brustplatte geht beim Upgrade verloren.
+* **Infinite Pearl (*Craft only!*):** Unendliche Enderperle.
+* **Goldi Upgrade Pickaxe (*Craft only!*):** Keine Behutsamkeit (*Silk Touch*) oder Glück (*Fortune*) möglich.
+* **Reinforced Mace Upgrade (*Craft only!*):** Warden droppt Sonic-Boom-Verzauberungsfähigkeit für diesen Streitkolben.
+* **Reinforced Netherite Sword Upgrade (*Craft only!*):** Wither droppt Wither-Skull-Verzauberungsfähigkeit nur für dieses Schwert.
+* **Reinforced Netherite Hoe Upgrade (*Craft only!*):** Evoker droppt Fang-Verzauberungsfähigkeit nur für diese Hacke.
+
+### Bildnachweise zu Upgrades & Spezial-Items
+
 <img width="1116" height="544" alt="smithing_custom_upgrade_elytra" src="https://github.com/user-attachments/assets/e6940964-d573-41be-ab4b-e72f3feac71c" />
-
-
-
-Infinite Pearl (Craft only!)
-
 
 <img width="794" height="282" alt="ethernal pearl" src="https://github.com/user-attachments/assets/228c8a1c-46a0-46a3-b9ac-1904cc3c8197" />
 
-
-Goldi Upgrade Pickaxe (Craft only!) (No Silktouch/Fortune possible!)
-
 <img width="974" height="488" alt="smithing_custom_upgrade_goldi" src="https://github.com/user-attachments/assets/7b9c0670-6278-4349-8c00-f62207c2da49" />
-
-Reinforced Mace Upgrade (Craft only!) Warden drops Sonic Boom enchantment ability for this Mace!
 
 <img width="928" height="441" alt="smithing_custom_upgrade_mace" src="https://github.com/user-attachments/assets/6e56cebe-dbcd-40bb-b0c5-83bb1f171af0" />
 
-
-Reinforce Netherite Sword Upgrade (Craft only!) Wither drops Wither Skull enchantment ability only for this Sword!
-
 <img width="1026" height="442" alt="smithing_custom_upgrade_sword" src="https://github.com/user-attachments/assets/239e0bdd-4961-408f-afe4-1a4023c5b2ec" />
-
-Reinforced Netherite Hoe Upgrade (Craft only!) Evoker drops Fang Enchantment ability only for this Hoe!
 
 <img width="925" height="448" alt="smithing_custom_upgrade_hoe" src="https://github.com/user-attachments/assets/88bc78a0-1514-449a-8a32-afca8361de32" />
 
+---
 
-Armor Trim Bonus from https://modrinth.com/datapack/astras-trim-bonuses:
+## Gear Tinkering (Schmiedetisch-Aktionen)
 
-Zerver-Customication-Balancing:
+*Hinweis: Entsprechende Items auf einen Schmiedetisch (*Smithing Table*) werfen:*
 
-MATERIAL BONUSES
-- AMETHYST: glowing effect.
-- COPPER: +4 mining efficiency.
-- DIAMOND: +0.0125 movement speed.
-- EMERALD: +0.5 attack knockback.
-- GOLD: +0.25 attack speed.
-- IRON: +2 armor points.
-- LAPIS: +1 respiration.
-- NETHERITE: -0.15 taken knockback.
-- QUARTZ: -0.1 fall damage taken.
-- REDSTONE: +1 attack damage.
-- RESIN: -0.125 burning time.
+* **Repair Cost Resetting:** Amethystsplitter (*Amethyst Shards*) mit einem Item kombinieren, um die Reparaturkosten zu senken.
+* **Trim Removal:** Diamant mit einem Rüstungsteil mit Trim kombinieren, um den Trim zu entfernen.
+* **Curse Removal:** Echosplitter (*Echo Shard*) mit einem verfluchten Item (*Curse of Vanishing* oder *Curse of Binding*) kombinieren, um Flüche zu entfernen.
+* **Enchantment Transferring:** Verzaubertes Item mit einem normalen Buch kombinieren, um Verzauberungen auf das Buch zu übertragen.
+* **Book Unsigning (ab 1.21.5+):** Signiertes Buch mit Feder und Tintenbeutel (*Ink Sac*) kombinieren, um die Signatur zu entfernen.
 
-PATTERN SET BONUSES
-- BOLT: +0.05 movement speed, +0.5 attack speed, +1 XP per second, -0.5 attack damage
-- COAST: +7 respiration, +1 XP per second, -0.1 block break speed, -0.005 movement speed
-- DUNE: +6 attack damage, +1 XP per second, -0.15 attack speed, -0.005 movement speed
-- EYE: -0.35 fall damage multiplier, +1 XP per second, -0.15 attack speed, -2 armor toughness
-- FLOW: +0.84 jump strength, +4 safe fall distance, +1 XP per second, +0.03 gravity
-- HOST: +16 mining efficiency, +1 XP per second, -0.5 entity interaction range, -0.5 block interaction range
-- RAISER: +2 entity interaction range, +2 block interaction range, +0.25 scale, +1 XP per second
-- RIB: -0.5 burning time, +1 movement efficiency, +1 XP per second, -2 maximum health
-- SENTRY: +1 attack speed, +1 XP per second, -1 attack damage, -2 armor points
-- SHAPER: -0.25 scale, +0.1 movement speed, +1 XP per second, -0.5 entity interaction range
-- SILENCE: +3 armor points, +0.3 explosion knockback resistance, +1 XP per second, -0.015 movement speed
-- SNOUT: +3 attack damage, +0.5 attack knockback, +1 XP per second, -0.15 attack speed
-- SPIRE: +5 safe fall distance, -0.25 fall damage multiplier, +1 XP per second, -0.02 gravity
-- TIDE: +2 submerged mining speed, +4 respiration, +0.5 burning time, +1 XP per second
-- VEX: +1 attack knockback, +0.75 attack speed, +1 XP per second, -0.03 gravity
-- WARD: +1 knockback resistance, +4 entity interaction range, +0.5 scale, +1 XP per second
-- WAYFINDER: +4 block interaction range, +1 XP per second, -0.15 block break speed, -0.5 entity interaction range
-- WILD: +3 attack knockback, +1 XP per second, +0.15 burning time, +0.15 fall damage multiplier
+---
+
+## Armor Trim Boni (Astra's Trim Bonuses – Rebalanced)
+
+Basis: [Astra's Trim Bonuses auf Modrinth](https://modrinth.com/datapack/astras-trim-bonuses) – angepasst an unser Server-Balancing.
+
+### Material-Boni
+* **AMETHYST:** Glowing-Effekt + **+0.02 Jump Strength** pro Rüstungsteil
+* **COPPER:** +4 Mining Efficiency
+* **DIAMOND:** +0.0125 Movement Speed
+* **EMERALD:** +0.5 Attack Knockback
+* **GOLD:** +0.25 Attack Speed
+* **IRON:** +2 Armor Points
+* **LAPIS:** +1 Respiration
+* **NETHERITE:** -0.15 Taken Knockback
+* **QUARTZ:** -0.1 Fall Damage Taken
+* **REDSTONE:** +1 Attack Damage
+* **RESIN:** -0.125 Burning Time
+
+### Pattern-Set-Boni (volles Rüstungsset mit demselben Trim-Muster)
+* **BOLT:** +0.05 movement speed, +0.5 attack speed, +1 XP per second, -0.5 attack damage
+* **COAST:** +7 respiration, +1 XP per second, -0.1 block break speed, -0.005 movement speed
+* **DUNE:** +6 attack damage, +1 XP per second, -0.15 attack speed, -0.005 movement speed
+* **EYE:** -0.35 fall damage multiplier, +1 XP per second, -0.15 attack speed, -2 armor toughness
+* **FLOW:** +0.84 jump strength, +4 safe fall distance, +1 XP per second, +0.03 gravity
+* **HOST:** +16 mining efficiency, +1 XP per second, -0.5 entity interaction range, -0.5 block interaction range
+* **RAISER:** +2 entity interaction range, +2 block interaction range, +0.25 scale, +1 XP per second
+* **RIB:** -0.5 burning time, +1 movement efficiency, +1 XP per second, -2 maximum health
+* **SENTRY:** +1 attack speed, +1 XP per second, -1 attack damage, -2 armor points
+* **SHAPER:** -0.25 scale, +0.1 movement speed, +1 XP per second, -0.5 entity interaction range
+* **SILENCE:** +3 armor points, +0.3 explosion knockback resistance, +1 XP per second, -0.015 movement speed
+* **SNOUT:** +3 attack damage, +0.5 attack knockback, +1 XP per second, -0.15 attack speed
+* **SPIRE:** +5 safe fall distance, -0.25 fall damage multiplier, +1 XP per second, -0.02 gravity
+* **TIDE:** +2 submerged mining speed, +4 respiration, +0.5 burning time, +1 XP per second
+* **VEX:** +1 attack knockback, +0.75 attack speed, +1 XP per second, -0.03 gravity
+* **WARD:** +1 knockback resistance, +4 entity interaction range, +0.5 scale, +1 XP per second
+* **WAYFINDER:** +4 block interaction range, +1 XP per second, -0.15 block break speed, -0.5 entity interaction range
+* **WILD:** +3 attack knockback, +1 XP per second, +0.15 burning time, +0.15 fall damage multiplier
+
+---
+
+## Gameplay, QoL & Server-Mechaniken
+
+### Bereits beschriebene Features
+* **Revault:** Trail-Vaults setzen sich nach Ablauf des Timers zurück (**Normal Vaults: 1 Stunde**, **Ominous Vaults: 3 Stunden**). Der Timer zählt nur, wenn ein Spieler online ist.
+* **BedXP:** 7 XP-Punkte fürs Schlafen im Bett.
+* **FullGhastAhead:** Happy Ghasts sind 2× schneller.
+* **Herd Immunity:** Einmal einen Zombie-Villager heilen, und der gesamte Server erhält den Rabatt.
+* **qshulkerboxes:** Mit *Sneak + Rechtsklick* Shulkerboxen direkt im Inventar öffnen.
+
+### Zusätzliche Datapacks aus dem Server-Ordner
+* **BetterMultiplayerSleep:** Angepasstes Schlafen im Multiplayer.
+* **HungerBed:** Schlafen beeinflusst den Hungerwert.
+* **Throwable Fire Charges:** Feuerkugeln lassen sich werfen.
+* **afk-display:** Zeigt AFK-Status an.
+* **anvilcrusher_rework:** Überarbeitetes Zerbrechen/Nutzen von Ambossen.
+* **bcauldron:** Erweiterte Kessel-Mechaniken (*Cauldron*).
+* **dash_trident_killers:** Dash-Mechanik für Dreizacke (*Trident*).
+* **fast

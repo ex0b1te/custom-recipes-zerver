@@ -1,5 +1,5 @@
-# Custom-Recipes-Zerver
-Customized recipes from datapacks on our vanilla server
+# Custom-Recipes/Enchantments/Balancing-Zerver
+Customized datapacks on our vanilla server:
 
 These enchantments got added:
 
@@ -22,6 +22,15 @@ Craft only: Soulbound, Longivity, Eternal, Health(5)
 Alle enchantments without the "Craft only!" tag can be found in enchanting table, on random loot, on traded equipment, villager trades or in treasure chests. The Health enchantment is excluded from trading/traded equipment but its craftable and can be found in random loot and treasure loot!
 
 The most is self explaining
+
+Revault:
+
+All Trail vaults reset after a certain time. Normal vaults: 1 hour, Ominous vaults: 3 hours. (Timer only counts down if a player is online!)
+
+BedXP:
+7xp points for sleeping
+
+
 
 (Craft only!) Get the wither effect on a sword! Up to Wither 2! REBALANCED: Doesn't affect other players!
 <img width="873" height="269" alt="smithing_custom_enchantment_withering" src="https://github.com/user-attachments/assets/8623564f-09df-48bd-805c-7e0cb3d7db5e" />

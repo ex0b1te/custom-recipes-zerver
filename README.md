@@ -64,7 +64,7 @@
 
 ---
 
-## 🛡️ Upgrades und Spezial-Items
+## 📦 Upgrades und Spezial-Items
 
 - 🦋 **Elytra-Upgrade (*Craft only!*):** Brustplatte geht beim Upgrade verloren.
 - 🔮 **Infinite Pearl (*Craft only!*):** Unendliche Enderperle.

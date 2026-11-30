@@ -109,7 +109,7 @@
 Basis: [Astra's Trim Bonuses auf Modrinth](https://modrinth.com/datapack/astras-trim-bonuses) – angepasst an unser Server-Balancing.
 
 <details>
-<summary>🪨 Material-Boni anzeigen</summary>
+<summary>🔰 Material-Boni anzeigen</summary>
 
 - 💜 **AMETHYST:** Glowing-Effekt + **+0.02 Jump Strength** pro Rüstungsteil
 - 🟠 **COPPER:** +4 Mining Efficiency

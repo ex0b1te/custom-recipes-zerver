@@ -90,21 +90,21 @@ MATERIAL BONUSES
 - RESIN: -0.125 burning time.
 
 PATTERN SET BONUSES
-- BOLT: +0.05 movement speed, +0.5 attack speed, -0.5 attack damage
-- COAST: +7 respiration, -0.1 block break speed, -0.005 movement speed
-- DUNE: +6 attack damage, -0.15 attack speed, -0.005 movement speed
-- EYE: -0.35 fall damage multiplier, -0.15 attack speed, -2 armor toughness
-- FLOW: +0.84 jump strength, +4 safe fall distance, +0.03 gravity
-- HOST: +16 mining efficiency, -0.5 entity interaction range, -0.5 block interaction range
-- RAISER: +2 entity interaction range, +2 block interaction range, +0.25 scale
-- RIB: -0.5 burning time, +1 movement efficiency, -2 maximum health
-- SENTRY: +1 attack speed, -1 attack damage, -2 armor points
-- SHAPER: -0.25 scale, +0.1 movement speed, -0.5 entity interaction range
-- SILENCE: +3 armor points, +1 XP per second, -0.015 movement speed
-- SNOUT: +3 attack damage, +0.5 attack knockback, -0.15 attack speed
-- SPIRE: +5 safe fall distance, -0.25 fall damage multiplier, -0.02 gravity
-- TIDE: +2 submerged mining speed, +4 respiration, +0.5 burning time
-- VEX: +1 attack knockback, +0.75 attack speed, -0.03 gravity
-- WARD: +1 knockback resistance, +4 entity interaction range, +0.5 scale
-- WAYFINDER: +4 block interaction range, -0.15 block break speed, -0.5 entity interaction range
-- WILD: +3 attack knockback, +0.15 burning time, +0.15 fall damage multiplier
+- BOLT: +0.05 movement speed, +0.5 attack speed, +1 XP per second, -0.5 attack damage
+- COAST: +7 respiration, +1 XP per second, -0.1 block break speed, -0.005 movement speed
+- DUNE: +6 attack damage, +1 XP per second, -0.15 attack speed, -0.005 movement speed
+- EYE: -0.35 fall damage multiplier, +1 XP per second, -0.15 attack speed, -2 armor toughness
+- FLOW: +0.84 jump strength, +4 safe fall distance, +1 XP per second, +0.03 gravity
+- HOST: +16 mining efficiency, +1 XP per second, -0.5 entity interaction range, -0.5 block interaction range
+- RAISER: +2 entity interaction range, +2 block interaction range, +0.25 scale, +1 XP per second
+- RIB: -0.5 burning time, +1 movement efficiency, +1 XP per second, -2 maximum health
+- SENTRY: +1 attack speed, +1 XP per second, -1 attack damage, -2 armor points
+- SHAPER: -0.25 scale, +0.1 movement speed, +1 XP per second, -0.5 entity interaction range
+- SILENCE: +3 armor points, +0.3 explosion knockback resistance, +1 XP per second, -0.015 movement speed
+- SNOUT: +3 attack damage, +0.5 attack knockback, +1 XP per second, -0.15 attack speed
+- SPIRE: +5 safe fall distance, -0.25 fall damage multiplier, +1 XP per second, -0.02 gravity
+- TIDE: +2 submerged mining speed, +4 respiration, +0.5 burning time, +1 XP per second
+- VEX: +1 attack knockback, +0.75 attack speed, +1 XP per second, -0.03 gravity
+- WARD: +1 knockback resistance, +4 entity interaction range, +0.5 scale, +1 XP per second
+- WAYFINDER: +4 block interaction range, +1 XP per second, -0.15 block break speed, -0.5 entity interaction range
+- WILD: +3 attack knockback, +1 XP per second, +0.15 burning time, +0.15 fall damage multiplier

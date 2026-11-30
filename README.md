@@ -154,7 +154,7 @@ Basis: [Astra's Trim Bonuses auf Modrinth](https://modrinth.com/datapack/astras-
 ## 🎮 Gameplay, QoL & Server-Mechaniken
 
 - 🗝️ **Revault:** Trial-Vaults setzen sich nach Ablauf des Timers zurück (**Normal Vaults: 1 Stunde**, **Ominous Vaults: 3 Stunden**). Der Timer zählt nur, wenn ein Spieler online ist.
-- 🛏️ **BedXP:** 7 XP-Punkte fürs Schlafen im Bett.
+- 🛏️ **BedXP:** 160 XP-Punkte fürs Schlafen im Bett.
 - 🍖 **HungerBed:** Schlafen beeinflusst den Hungerwert.
 - 🌙 **BetterMultiplayerSleep:** Ein schlafender Spieler reicht, um die Nacht zu überspringen.
 - 🎈 **FullGhastAhead:** Happy Ghasts sind 2× schneller.

@@ -25,7 +25,7 @@
 | Verzauberung | Ziel-Items | Max. / Info | Herkunft | Besonderheiten |
 | :--- | :--- | :--- | :--- | :--- |
 | **Magnetic** | Alle Werkzeuge & Waffen | – | Standard | Zieht abgebaute Items beim Schleichen direkt zu dir |
-| **Reach** | Alle Werkzeuge & Waffen | – | Standard | Erhöhte Reichweite |
+| **Reach** | Alle Werkzeuge & Waffen | Stufe 2 | Standard | Erhöhte Reichweite |
 | **Veinminer** | Spitzhacke | – | Standard | Baut zusammenhängende Erzadern ab |
 | **Timber** | Axt | – | Standard | Fällt ganze Bäume |
 | **Life Steal** | Alle Waffen | Stufe 3 | Standard | Lebensraub bei Treffern |
@@ -33,7 +33,7 @@
 | **Freezing** | Schwert | Stufe 2 | Standard | Exklusiv: nur **eine** aus *Fire Aspect*, *Poisoning* oder *Freezing* möglich |
 | **Attack Speed** | Schwert, Streitkolben (Mace) | – | Standard | Erhöhte Angriffsgeschwindigkeit |
 | **Spectral** | Bogen | – | Standard | Spektral-Effekt |
-| **Withering** | Schwert | Bis Wither 2 | *Craft only!* | Rebalanced: Wirkt **nicht** gegen andere Spieler |
+| **Withering** | Schwert | Stufe 2 | *Craft only!* | Rebalanced: Wirkt **nicht** gegen andere Spieler |
 | **Soulbound** | Ausrüstung / Items | – | *Craft only!* | Bindet das Item an deine Seele |
 | **Longevity** | Ausrüstung / Items | – | *Craft only!* | Erhöhte Haltbarkeit |
 | **Health** | Rüstung | Stufe 5 | *No Trading* (Craft + Loot) | Mehr maximale Lebenspunkte |

@@ -6,7 +6,7 @@
 
 ## 🧭 Inhaltsverzeichnis
 1. [✨ Verzauberungen (Enchantments)](#-verzauberungen-enchantments)
-2. [🛡️ Upgrades und Spezial-Items](#-upgrades-und-spezial-items)
+2. [🛡️ Upgrades und Spezial-Items](#upgrades-und-spezial-items)
 3. [🔨 Gear Tinkering (Schmiedetisch-Aktionen)](#-gear-tinkering-schmiedetisch-aktionen)
 4. [👑 Armor Trim Boni (Astra's Trim Bonuses – Rebalanced)](#-armor-trim-boni-astras-trim-bonuses--rebalanced)
 5. [🎮 Gameplay, QoL & Server-Mechaniken](#-gameplay-qol--server-mechaniken)

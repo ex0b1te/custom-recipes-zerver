@@ -153,6 +153,7 @@ Basis: [Astra's Trim Bonuses auf Modrinth](https://modrinth.com/datapack/astras-
 
 ## 🎮 Gameplay, QoL & Server-Mechaniken
 
+- 💎 **DiamondNuggets** Plugin to smelt Diamond tools into Diamond Nuggets. 9 Diamond-Nuggets = 1 Diamond
 - 🗝️ **Revault:** Trial-Vaults setzen sich nach Ablauf des Timers zurück (**Normal Vaults: 1 Stunde**, **Ominous Vaults: 3 Stunden**). Der Timer zählt nur, wenn ein Spieler online ist.
 - 🛏️ **BedXP:** 160 XP-Punkte fürs Schlafen im Bett.
 - 🍖 **HungerBed:** Schlafen beeinflusst den Hungerwert.
@@ -161,8 +162,8 @@ Basis: [Astra's Trim Bonuses auf Modrinth](https://modrinth.com/datapack/astras-
 - 💚 **Herd Immunity:** Einmal einen Zombie-Villager heilen, und der gesamte Server erhält den Rabatt.
 - 📦 **qshulkerboxes:** *Sneak + Rechtsklick*, um Shulkerboxen direkt im Inventar zu öffnen.
 - 💤 **afk-display:** Zeigt den AFK-Status an.
-- 💎 **anvilcrusher_rework:** 64 Kohleblöcke können zu 1 Diamond Ore gecrushed werden.
-- 🪣 **bcauldron:** Erweiterte Kessel-Mechaniken ([Ketket's Better Cauldrons](https://modrinth.com/datapack/ketkets-better-cauldrons)):
+- 🚀 **anvilcrusher_rework:** 64 Kohleblöcke können zu 1 Diamond Ore gecrushed werden.
+- 🎗️ **bcauldron:** Erweiterte Kessel-Mechaniken ([Ketket's Better Cauldrons](https://modrinth.com/datapack/ketkets-better-cauldrons)):
   - Farben entfernen (z. B. bei Glas, Rüstung oder Wolle)
   - `Dirt → Mud` und `Concrete Powder → Concrete`
 - 🔱 **dash_trident_killers:** Bedrock-Trident-Killer in Java.

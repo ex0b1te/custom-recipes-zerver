@@ -153,6 +153,7 @@ Basis: [Astra's Trim Bonuses auf Modrinth](https://modrinth.com/datapack/astras-
 
 ## 🎮 Gameplay, QoL & Server-Mechaniken
 
+- 🔱 **Better-Trident** + 1 Verzauberung für Trident (Deep Sea Curse), Netherite Upgrade im Smithing Table (+1 Attack Damage), Loyality 1-3 (Schnelleres zurückkommen), Looting kann verzaubert werden
 - 💎 **DiamondCoins** Schmelze Diamond-Tools in Diamond Coins. 9 Diamond-Coins = 1 Diamond
 - 🗝️ **Revault:** Trial-Vaults setzen sich nach Ablauf des Timers zurück (**Normal Vaults: 1 Stunde**, **Ominous Vaults: 3 Stunden**). Der Timer zählt nur, wenn ein Spieler online ist.
 - 🛏️ **BedXP:** 160 XP-Punkte fürs Schlafen im Bett.

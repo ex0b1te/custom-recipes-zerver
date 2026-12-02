@@ -24,10 +24,10 @@
 
 | Verzauberung | Ziel-Items | Max. / Info | Herkunft | Besonderheiten |
 | :--- | :--- | :--- | :--- | :--- |
-| 🧲 **Magnetic** | Alle Werkzeuge & Waffen | – | Standard | Zieht abgebaute Items beim Schleichen direkt zu dir |
+| 🧲 **Magnetic** | Alle Werkzeuge & Waffen | – | Standard | Teleportiert abgebaute Items direkt zu dir |
 | 📏 **Reach** | Alle Werkzeuge & Waffen | Stufe 3 | Standard | Erhöhte Reichweite |
 | ⛏️ **Veinminer** | Spitzhacke | – | Standard | Baut zusammenhängende Erzadern ab |
-| 🪓 **Timber** | Axt | – | Standard | Fällt ganze Bäume |
+| 🪓 **Timber** | Axt | – | Standard | Fällt ganze Bäume nur beim sneaken!|
 | 🩸 **Life Steal** | Alle Waffen | Stufe 3 | Standard | Lebensraub bei Treffern |
 | 🧪 **Poisoning** | Schwert | Stufe 2 | Standard | Exklusiv: nur **eine** aus *Fire Aspect*, *Poisoning* oder *Freezing* möglich |
 | ❄️ **Freezing** | Schwert | Stufe 2 | Standard | Exklusiv: nur **eine** aus *Fire Aspect*, *Poisoning* oder *Freezing* möglich |
@@ -153,7 +153,7 @@ Basis: [Astra's Trim Bonuses auf Modrinth](https://modrinth.com/datapack/astras-
 
 ## 🎮 Gameplay, QoL & Server-Mechaniken
 
-- 💎 **DiamondNuggets** Plugin to smelt Diamond tools into Diamond Nuggets. 9 Diamond-Nuggets = 1 Diamond ([Diamond Nuggets](https://modrinth.com/plugin/diamondnuggets?g=26.3&l=paper)):
+- 💎 **DiamondCoins** Schmelze Diamond-Tools in Diamond Coins. 9 Diamond-Coins = 1 Diamond
 - 🗝️ **Revault:** Trial-Vaults setzen sich nach Ablauf des Timers zurück (**Normal Vaults: 1 Stunde**, **Ominous Vaults: 3 Stunden**). Der Timer zählt nur, wenn ein Spieler online ist.
 - 🛏️ **BedXP:** 160 XP-Punkte fürs Schlafen im Bett.
 - 🍖 **HungerBed:** Schlafen beeinflusst den Hungerwert.

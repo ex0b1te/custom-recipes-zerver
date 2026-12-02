@@ -72,6 +72,7 @@
 - 🔨 **Reinforced Mace Upgrade (*Craft only!*):** Warden droppt Sonic-Boom-Verzauberungsfähigkeit für diesen Streitkolben.
 - ⚔️ **Reinforced Netherite Sword Upgrade (*Craft only!*):** Wither droppt Wither-Skull-Verzauberungsfähigkeit nur für dieses Schwert.
 - 🌾 **Reinforced Netherite Hoe Upgrade (*Craft only!*):** Evoker droppt Fang-Verzauberungsfähigkeit nur für diese Hacke.
+- 🔱 **Reinforce Trident Upgrade (*Craft only!*):** Trident bekommt +1 Attack Damage und mehr Haltbarkeit
 
 <details>
 <summary>🖼️ Bildnachweise zu Upgrades & Spezial-Items (ausklappen)</summary>
@@ -87,6 +88,9 @@
 <img width="1026" height="442" alt="smithing_custom_upgrade_sword" src="https://github.com/user-attachments/assets/239e0bdd-4961-408f-afe4-1a4023c5b2ec" />
 
 <img width="925" height="448" alt="smithing_custom_upgrade_hoe" src="https://github.com/user-attachments/assets/88bc78a0-1514-449a-8a32-afca8361de32" />
+
+<img width="960" height="405" alt="smithing_custom_upgrade_trident" src="https://github.com/user-attachments/assets/a71c3493-3878-4c0f-a0be-01206e7cc455" />
+
 
 </details>
 
